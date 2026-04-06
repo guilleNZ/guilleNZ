@@ -1,5 +1,6 @@
 <h2 align="center">Hi there 👋, I'm Guillermo Enrique Núñez Añez!</h2>
 <h3 align="center">A passionate Full Stack Developer with a love for Music, Technology, Movies and Nature</h3>
+<p><i>In this profile, you’ll find my growth as a developer, from foundational concepts to capstone projects. I document every challenge and project I complete as I continue to learn and grow.</i></p>
 
 <p align="center">
   <img src="https://images.unsplash.com/photo-1522252234503-e356532cafd5?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="coding background" width="100%"/>
