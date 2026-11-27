@@ -35,7 +35,7 @@
   <a href="mailto:nunezanez.guillermo@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail" />
   </a>
-  <a href="www.linkedin.com/in/guillermo-núnezanez" target="_blank">
+  <a href="www.linkedin.com/in/guille-nunezanez" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin" />
   </a>
 </div>
@@ -50,7 +50,7 @@
 
 ### 🌍 Languages:
 - Spanish – Native
-- English – Intermediate
+- English – B1
 
 ---
 
@@ -62,6 +62,6 @@
 ---
 
 ### ⚡ Fun fact:
-When I’m not coding: Finding rhythm in music, stories on screen, and silence in nature.
+When I’m not coding: Find me in the rhythm of music, and in the silence of nature.
 
 ---
